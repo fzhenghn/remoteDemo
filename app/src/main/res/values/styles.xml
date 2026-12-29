@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.VoxelFlow" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">#4b4363</item>
+        <item name="android:statusBarColor">#6d6487</item>
+        <item name="android:navigationBarColor">#4b4363</item>
+    </style>
+</resources>
